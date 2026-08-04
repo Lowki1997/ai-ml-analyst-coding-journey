@@ -1,0 +1,11 @@
+- Day 0: Created Repo, .Venv, gitignore, and requirments (to learn proper project folder formatting)
+
+- Day 1: Learning Pandas groupby, which lets you set catagories and then get counts, averages, minimuims, maximums, etc while being able to aggregate them and then re-combine them. 
+    - .agg is the way to agregrate easily
+    - can do multiple fucntions at once using a list
+    - split-apply-combine method
+    - multi-column grouping naturally creates hierarchical indexes
+    - can use lambda functions for custom outputs
+    - using the built in functions makes the code run faster
+    - can transfrom data in the same df to preserve order
+    - can also create new df's if necessary
