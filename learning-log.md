@@ -9,3 +9,16 @@
     - using the built in functions makes the code run faster
     - can transfrom data in the same df to preserve order
     - can also create new df's if necessary
+
+- Day 2: Touched up on .merge/.join functions in pandas, nothing really new
+    - did learn about how inner/outer/left/right joins work
+        - how='inner': Keeps only combinations present in both DataFrames
+        - how='outer': Keeps all combinations, filling missing values with
+        - how='left': Keeps all keys from the left DataFrame
+        - how='right': Keeps all keys from the right DataFrame
+    -
+
+- Day 3: learned time-series handling
+    - can change the index to be date for time range sorting 
+    - can generate date time, and parse most formats
+    - can drill down by time as well
