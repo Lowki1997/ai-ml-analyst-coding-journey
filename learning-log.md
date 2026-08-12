@@ -22,3 +22,8 @@
     - can change the index to be date for time range sorting 
     - can generate date time, and parse most formats
     - can drill down by time as well
+
+- Day 4: Began to import the data
+    - having issues with taking this xlsx file and extracting the sheets correctly
+    - need to figure our how to build the pandas index based on the sheets
+    - neeed to get excel to inspect the raw data and try to debug from there
