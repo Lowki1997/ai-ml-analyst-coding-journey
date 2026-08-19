@@ -27,3 +27,9 @@
     - having issues with taking this xlsx file and extracting the sheets correctly
     - need to figure our how to build the pandas index based on the sheets
     - neeed to get excel to inspect the raw data and try to debug from there
+
+- Day 5: Learned more about importing .XLSX files using pandas / merged the dfs
+    - learned how to select which sheet to use
+    - found out my xlsx didn't have sheets in the first places
+    - no issues with merging
+    - next time I will group the data by date and create trend graphs to analyze
